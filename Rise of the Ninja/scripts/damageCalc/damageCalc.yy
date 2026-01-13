@@ -1,0 +1,13 @@
+{
+  "$GMScript":"",
+  "%Name":"damageCalc",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"damageCalc",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

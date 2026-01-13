@@ -1,0 +1,13 @@
+{
+  "$GMScript":"",
+  "%Name":"attackSounds",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"attackSounds",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

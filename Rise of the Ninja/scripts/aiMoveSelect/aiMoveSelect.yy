@@ -1,0 +1,13 @@
+{
+  "$GMScript":"",
+  "%Name":"aiMoveSelect",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"aiMoveSelect",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
